@@ -10,4 +10,22 @@ package Modelo;
  */
 public class Empleado {
     
+ protected String nombre;
+    protected double salarioBase;
+
+    public Empleado(String nombre, double salarioBase) {
+        this.nombre = nombre;
+        this.salarioBase = salarioBase;
+    }
+    
+    //metodo sera polimórfico
+    
+    public double calcuclarPago(){
+        
+        return salarioBase;
+    }
+
+    public String getNombre() {
+        return nombre;
+    }
 }
