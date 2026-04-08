@@ -4,32 +4,30 @@
  */
 package Controlador;
 
-import java.util.ArrayList;
-mport Modelo.Empleado;
-import java.util.ArrayList;
+import Modelo.Empleado;
 import Modelo.Gerente;
+import java.util.ArrayList;
 
-/**
- *
- * @author usuario
- */
 public class NominaControlador {
-    i
-public class NominaController {
 
     private ArrayList<Empleado> listaEmpleados;
     //crear atributos
 
-    public NominaController() {
+    public NominaControlador() {
+
         this.listaEmpleados = new ArrayList<>();
+    }
+
+    //Registro de empleados 
+    public void RegistrarEmpleados(Empleado e) {
+
+        listaEmpleados.add(e);
 
     }
 
-    //registro de empleados
-    public void registrarEmpleados(Empleado e) {
-        listaEmpleados.add(e);}
-
+    //sobrecarga
     public Empleado buscar(String nombre) {
+
         for (Empleado e : listaEmpleados) {
             if (e.getNombre().equalsIgnoreCase(nombre)) {
                 return e;
@@ -37,21 +35,21 @@ public class NominaController {
 
         }
         return null;
-
     }
-    //sobrecarga: buscar por la posicion de la lista:
 
+    //sobrecarga: buscar po la posicion de la ista
     public Empleado buscar(int indice) {
+
         if (indice >= 0 && indice < listaEmpleados.size()) {
+
             return listaEmpleados.get(indice);
         }
         return null;
     }
 
-    public ArrayList<Empleado> obtenerLista() {
+    public ArrayList<Empleado> obtenerLita() {
+
         return listaEmpleados;
     }
-
-}
 
 }
